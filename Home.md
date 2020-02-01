@@ -1,6 +1,6 @@
 Welcome to the ASE_ProjectProposal wiki!
 
-    **SMART TECH QUIZ
+    SMART TECH QUIZ
 
  Team Members Information
 Class ID	Name
